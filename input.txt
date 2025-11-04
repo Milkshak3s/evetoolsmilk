@@ -1,0 +1,119 @@
+2025-11-04 18:00	Tue @ 10:00 AM
+1h 10m 54s	1-2J4P
+Delve	6.7 ly
+9 jumps	
+
+Astrahus
+Armor
+friendly
+Watchtower
+SYN Holding	   
+2025-11-04 18:51	Tue @ 10:51 AM
+2h 0m 59s	K-L690
+Planet II
+Querious	6.5 ly
+9 jumps	
+
+Orbital Skyhook
+Hull
+hostile
+-
+Diplomatie Rapide	   
+2025-11-04 19:09	Tue @ 11:09 AM
+2h 18m 59s	K-L690
+Planet I
+Querious	6.5 ly
+9 jumps	
+
+Orbital Skyhook
+Hull
+hostile
+-
+Diplomatie Rapide	   
+2025-11-05 10:33	Wed @ 2:33 AM
+17h 43m 8s	YOP-0T
+p3
+Querious	9.7 ly
+15 jumps	
+
+Mercenary Den
+Armor
+hostile
+-
+-	   
+2025-11-05 10:35	Wed @ 2:35 AM
+17h 44m 59s	BX2-ZX
+BX2-ZX I
+Querious	5.7 ly
+15 jumps	
+
+Orbital Skyhook
+Final
+hostile
+Orbital Skyhook ( BX2-ZX I )
+Guns-R-Us Toy Company	   
+2025-11-05 14:08	Wed @ 6:08 AM
+21h 18m 7s	UQY-IK
+p7
+Querious	10.4 ly
+15 jumps	
+
+Mercenary Den
+Armor
+hostile
+-
+-	   
+2025-11-05 16:09	Wed @ 8:09 AM
+23h 18m 59s	9CG6-H
+Querious	8.0 ly
+11 jumps	
+
+Mercenary Den
+Armor
+hostile
+-
+-	   
+2025-11-05 18:28	Wed @ 10:28 AM
+1d 1h 38m 3s	YW-SYT
+p8
+Querious	7.3 ly
+13 jumps	
+
+Mercenary Den
+Armor
+hostile
+-
+-	   
+2025-11-05 21:38	Wed @ 1:38 PM
+1d 4h 47m 59s	C-7SBM
+C-7SBM I
+Querious	7.2 ly
+15 jumps	
+
+Orbital Skyhook
+Final
+hostile
+Orbital Skyhook ( C-7SBM I )
+Guns-R-Us Toy Company	   
+2025-11-05 22:41	Wed @ 2:41 PM
+1d 5h 50m 59s	UYU-VV
+UYU-VV I
+Querious	7.8 ly
+12 jumps	
+
+Orbital Skyhook
+Final
+hostile
+2025-11-05 23:12	Wed @ 3:12 PM
+1d 6h 20m 44s	5V-BJI
+Planet 3 Moon 1
+Querious	5.0 ly
+7 jumps	
+
+Minmatar Control Tower Small
+Final
+hostile
+-
+KICK	   
+
+
