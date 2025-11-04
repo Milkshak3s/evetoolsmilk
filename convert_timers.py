@@ -202,14 +202,25 @@ def format_timer_line(entry, high_priority=False):
     owner = entry.get('owner', '')
 
     # Simplify structure name
-    if 'Skyhook' in structure:
+    structure_lower = structure.lower()
+    if 'skyhook' in structure_lower:
         structure = 'Skyhook'
-    elif 'Astrahus' in structure:
+    elif 'astrahus' in structure_lower:
         structure = 'Astrahus'
-    elif 'Metenox' in structure:
+    elif 'raitaru' in structure_lower:
+        structure = 'Raitaru'
+    elif 'athanor' in structure_lower:
+        structure = 'Athanor'
+    elif 'metenox' in structure_lower:
         structure = 'Metenox'
-    elif 'Mercenary Den' in structure:
+    elif 'mercenary den' in structure_lower:
         structure = 'Mercenary Den'
+
+    # Translate hull/armor to FINAL for specific structure types
+    final_structures = ['skyhook', 'astrahus', 'raitaru', 'athanor', 'mercenary den']
+    if any(struct in structure_lower for struct in final_structures):
+        if status in ['HULL', 'ARMOR']:
+            status = 'FINAL'
 
     # Use ? if no owner is present
     if not owner:
