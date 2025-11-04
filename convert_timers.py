@@ -152,10 +152,21 @@ def format_output(entries, reference_date=None):
 
     for entry in entries:
         standing = entry.get('standing', '').lower()
+        structure = entry.get('structure', '').lower()
+
+        # Determine the actual status after conversion rules
         status = entry.get('status', '').upper()
+        final_structures_for_conversion = ['skyhook', 'astrahus', 'raitaru', 'athanor', 'mercenary den']
+        if any(struct in structure for struct in final_structures_for_conversion):
+            if status in ['HULL', 'ARMOR']:
+                status = 'FINAL'
 
         if standing == 'friendly':
-            if status == 'FINAL':
+            # Exclude skyhooks, mercenary dens, and metenox from high priority
+            exclude_from_high_priority = ['skyhook', 'mercenary den', 'metenox']
+            is_excluded = any(excluded in structure for excluded in exclude_from_high_priority)
+
+            if status == 'FINAL' and not is_excluded:
                 defense_high_priority.append(entry)
             else:
                 defense_other.append(entry)
